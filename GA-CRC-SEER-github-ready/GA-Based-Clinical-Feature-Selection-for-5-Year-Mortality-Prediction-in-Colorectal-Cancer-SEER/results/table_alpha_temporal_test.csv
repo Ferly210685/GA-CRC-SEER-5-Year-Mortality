@@ -1,0 +1,7 @@
+alpha,k,Temporal-test AUC,AUC all candidates,ΔAUC,ΔAUC 95% CI,DeLong p,Non-inferior (lower CI > -0.01),Features
+0.0,13,0.8197,0.8197,0.0,-0.0007 to 0.0008,0.9133850438827699,yes,Age; Sex; Race/ethnicity; Primary site; Histology; Grade; Tumour size (mm); Surgery of primary site; Surgery/radiation sequence; Radiation; Chemotherapy; Time to treatment (days); Rural-urban continuum
+0.01,11,0.82,0.8197,0.0003,-0.0006 to 0.0011,0.5053000075275391,yes,Age; Sex; Race/ethnicity; Primary site; Histology; Grade; Tumour size (mm); Surgery of primary site; Radiation; Chemotherapy; Time to treatment (days)
+0.02,9,0.8178,0.8197,-0.0018,-0.0032 to -0.0006,0.004727412028919563,yes,Age; Primary site; Histology; Grade; Tumour size (mm); Surgery of primary site; Radiation; Chemotherapy; Time to treatment (days)
+0.05,6,0.8094,0.8197,-0.0103,-0.0123 to -0.0085,8.59715176478154e-25,no,Age; Histology; Grade; Tumour size (mm); Surgery of primary site; Time to treatment (days)
+0.1,6,0.8094,0.8197,-0.0103,-0.0123 to -0.0085,8.59715176478154e-25,no,Age; Histology; Grade; Tumour size (mm); Surgery of primary site; Time to treatment (days)
+0.2,4,0.7963,0.8197,-0.0234,-0.0265 to -0.0203,2.4672232361239455e-46,no,Age; Histology; Surgery of primary site; Time to treatment (days)

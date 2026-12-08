@@ -1,0 +1,7 @@
+Feature,Mean |SHAP| (log-odds)
+Surgery of primary site,0.67750555
+Age,0.38756165
+Tumour size (mm),0.2732944
+Histology,0.23333988
+Grade,0.17088117
+Time to treatment (days),0.16520743

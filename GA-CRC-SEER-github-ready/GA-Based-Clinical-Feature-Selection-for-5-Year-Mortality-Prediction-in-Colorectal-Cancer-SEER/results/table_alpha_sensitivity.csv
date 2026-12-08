@@ -1,0 +1,7 @@
+alpha,k_mean,k_sd,proxy_auc_mean,proxy_auc_sd,consensus_k,consensus_features
+0.0,13.0,0.0,0.8004,0.0001,13,Age; Sex; Race/ethnicity; Primary site; Histology; Grade; Tumour size (mm); Surgery of primary site; Surgery/radiation sequence; Radiation; Chemotherapy; Time to treatment (days); Rural-urban continuum
+0.01,11.0,0.0,0.8001,0.0,11,Age; Sex; Race/ethnicity; Primary site; Histology; Grade; Tumour size (mm); Surgery of primary site; Radiation; Chemotherapy; Time to treatment (days)
+0.02,9.0,0.0,0.7983,0.0004,9,Age; Primary site; Histology; Grade; Tumour size (mm); Surgery of primary site; Radiation; Chemotherapy; Time to treatment (days)
+0.05,6.4,0.5477,0.793,0.0014,6,Age; Histology; Grade; Tumour size (mm); Surgery of primary site; Time to treatment (days)
+0.1,6.0,0.0,0.7919,0.0,6,Age; Histology; Grade; Tumour size (mm); Surgery of primary site; Time to treatment (days)
+0.2,4.0,0.0,0.7766,0.0003,4,Age; Histology; Surgery of primary site; Time to treatment (days)

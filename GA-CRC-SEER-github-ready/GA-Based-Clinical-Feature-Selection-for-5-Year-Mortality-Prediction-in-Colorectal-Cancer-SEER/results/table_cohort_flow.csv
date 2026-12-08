@@ -1,0 +1,7 @@
+Step,n
+SEER export (diagnosis 2007–2023),140366
+Diagnosed 2007–2018 (≥ 5 y potential follow-up),99032
+Known survival months,98395
+Not censored before 60 months (analytic cohort),96962
+"  development ((2007, 2015))",72933
+"  temporal_test ((2016, 2018))",24029

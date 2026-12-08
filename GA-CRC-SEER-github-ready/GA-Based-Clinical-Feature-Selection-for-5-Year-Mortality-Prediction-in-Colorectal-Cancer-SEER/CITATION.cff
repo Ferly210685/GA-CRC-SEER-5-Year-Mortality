@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "GA-Based Clinical Feature Selection for 5-Year Mortality Prediction in Colorectal Cancer (SEER)"
+type: software
+authors:
+  - family-names: "Andika"
+    given-names: "Tahta Herdian"
+    orcid: "https://orcid.org/0000-0001-7009-6114"
+    email: "tahta.herdian.a@aisyahuniversity.ac.id"
+    affiliation: "Department of Informatics Engineering, Aisyah University, Pringsewu, Lampung, Indonesia"
+repository-code: "https://github.com/Thata-ux/GA-Based-Clinical-Feature-Selection-for-5-Year-Mortality-Prediction-in-Colorectal-Cancer-SEER"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - genetic algorithm
+  - feature selection
+  - colorectal cancer
+  - SEER
+  - mortality prediction
+  - machine learning
+  - XGBoost
+  - SHAP

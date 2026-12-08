@@ -1,0 +1,165 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "matplotlib": "3.10.0",
+  "cpu_count": 4
+ },
+ "mode": "full",
+ "file": "export3 dataset crc.csv",
+ "cohort_flow": [
+  {
+   "Step": "SEER export (diagnosis 2007\u20132023)",
+   "n": 140366
+  },
+  {
+   "Step": "Diagnosed 2007\u20132018 (\u2265 5 y potential follow-up)",
+   "n": 99032
+  },
+  {
+   "Step": "Known survival months",
+   "n": 98395
+  },
+  {
+   "Step": "Not censored before 60 months (analytic cohort)",
+   "n": 96962
+  },
+  {
+   "Step": "  development ((2007, 2015))",
+   "n": 72933
+  },
+  {
+   "Step": "  temporal_test ((2016, 2018))",
+   "n": 24029
+  }
+ ],
+ "n_dev": 72933,
+ "n_test": 24029,
+ "event_rate_dev": 0.4107742722772956,
+ "event_rate_test": 0.4079653751716676,
+ "candidates": [
+  "Age",
+  "Sex",
+  "Race/ethnicity",
+  "Primary site",
+  "Histology",
+  "Grade",
+  "Tumour size (mm)",
+  "Surgery of primary site",
+  "Surgery/radiation sequence",
+  "Radiation",
+  "Chemotherapy",
+  "Time to treatment (days)",
+  "Median household income",
+  "Rural-urban continuum",
+  "Diagnostic confirmation"
+ ],
+ "n_candidates": 15,
+ "redundancy_checks": {
+  "Primary Site vs Site recode (unique pairs)": 1,
+  "Primary Site - labeled vs Primary Site (unique pairs)": 1,
+  "ICD-O-3 Hist/behav vs Histologic Type (unique pairs)": 1,
+  "Laterality: share of most frequent value (%)": 99.7
+ },
+ "ga_settings": {
+  "pop": 30,
+  "gen": 30,
+  "cx": 0.8,
+  "mut": 0.1,
+  "tour": 3,
+  "elite": 2,
+  "patience": 10,
+  "alpha": 0.05,
+  "runs": 20,
+  "fitness_cv": 3
+ },
+ "ga_stability": {
+  "mean_jaccard": 1.0,
+  "nogueira_stability": 1.0,
+  "n_unique_subsets": 1,
+  "k_mean": 6.0,
+  "k_sd": 0.0,
+  "auc_mean": 0.7919261124122152,
+  "auc_sd": 1.1390647892519134e-16,
+  "early_stopped_runs": 20,
+  "mean_stop_gen": 21.55,
+  "mean_time_per_run_s": 144.46750494241715,
+  "unique_subsets_evaluated": 4386,
+  "consensus_k": 6,
+  "consensus_proxy_auc": 0.7919261124122153,
+  "all_features_proxy_auc": 0.799883165612472,
+  "best_run_features": [
+   "Age",
+   "Histology",
+   "Grade",
+   "Tumour size (mm)",
+   "Surgery of primary site",
+   "Time to treatment (days)"
+  ]
+ },
+ "ga_consensus": [
+  "Age",
+  "Histology",
+  "Grade",
+  "Tumour size (mm)",
+  "Surgery of primary site",
+  "Time to treatment (days)"
+ ],
+ "random_subsets": {
+  "n": 200,
+  "mean": 0.7222024479451942,
+  "sd": 0.03693973678144547,
+  "max": 0.7858634603602478
+ },
+ "lasso_C": 1.0,
+ "lasso_nonzero": [
+  "Age",
+  "Chemotherapy",
+  "Diagnostic confirmation",
+  "Grade",
+  "Histology",
+  "Median household income",
+  "Primary site",
+  "Race/ethnicity",
+  "Radiation",
+  "Rural-urban continuum",
+  "Sex",
+  "Surgery of primary site",
+  "Surgery/radiation sequence",
+  "Time to treatment (days)",
+  "Tumour size (mm)"
+ ],
+ "lasso_entry_order": [
+  "Time to treatment (days)",
+  "Diagnostic confirmation",
+  "Age",
+  "Tumour size (mm)",
+  "Chemotherapy",
+  "Surgery of primary site",
+  "Grade",
+  "Sex",
+  "Histology",
+  "Primary site",
+  "Median household income",
+  "Radiation",
+  "Race/ethnicity",
+  "Surgery/radiation sequence",
+  "Rural-urban continuum"
+ ],
+ "best_model_ga": "XGBoost",
+ "runtime_min": {
+  "ga_main_runs": 48.15590438048045,
+  "ga_alpha_sensitivity": 32.38380936781565,
+  "comparators": 2.5453986644744875,
+  "comparators_test": 0.19367663462956747,
+  "tuning": 16.422324764728547,
+  "final_cv": 20.78710021972656,
+  "test_predictions": 3.279224685827891,
+  "alpha_test": 0.2134522318840027,
+  "all_checkpointed_steps": 123.98089094956715,
+  "this_session": 128.80896297693252
+ }
+}

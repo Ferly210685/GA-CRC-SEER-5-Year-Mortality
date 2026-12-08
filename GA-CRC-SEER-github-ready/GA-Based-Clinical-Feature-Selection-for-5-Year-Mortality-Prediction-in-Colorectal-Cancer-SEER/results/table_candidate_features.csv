@@ -1,0 +1,16 @@
+Feature,Type,Levels (after grouping),Missing/unknown (%)
+Age,numeric,-,0.0
+Sex,categorical,2,0.0
+Race/ethnicity,categorical,6,0.0
+Primary site,categorical,11,0.0
+Histology,categorical,21,0.0
+Grade,categorical,5,15.9
+Tumour size (mm),numeric,-,22.3
+Surgery of primary site,categorical,20,0.4
+Surgery/radiation sequence,categorical,5,0.0
+Radiation,categorical,6,0.0
+Chemotherapy,categorical,2,0.0
+Time to treatment (days),numeric,-,10.6
+Median household income,numeric,-,0.0
+Rural-urban continuum,categorical,6,0.0
+Diagnostic confirmation,categorical,7,0.3

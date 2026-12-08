@@ -1,0 +1,7 @@
+Method,k,Proxy CV ROC-AUC,Percentile vs random k-subsets,Temporal-test ROC-AUC (95% CI),Features
+All candidates,15,0.7999,,0.8197 (0.8143–0.8250),Age; Sex; Race/ethnicity; Primary site; Histology; Grade; Tumour size (mm); Surgery of primary site; Surgery/radiation sequence; Radiation; Chemotherapy; Time to treatment (days); Median household income; Rural-urban continuum; Diagnostic confirmation
+GA consensus,6,0.7919,100.0,0.8094 (0.8036–0.8144),Age; Histology; Grade; Tumour size (mm); Surgery of primary site; Time to treatment (days)
+LASSO-L1 (top-k),6,0.7806,99.0,0.8045 (0.7990–0.8102),Time to treatment (days); Diagnostic confirmation; Age; Tumour size (mm); Chemotherapy; Surgery of primary site
+Mutual information (top-k),6,0.7919,100.0,0.8092 (0.8032–0.8142),Surgery of primary site; Histology; Time to treatment (days); Tumour size (mm); Age; Grade
+XGBoost gain (top-k),6,0.7863,100.0,0.8044 (0.7990–0.8095),Surgery of primary site; Age; Chemotherapy; Tumour size (mm); Grade; Histology
+RFE-XGBoost,6,0.7863,100.0,0.8044 (0.7988–0.8094),Age; Histology; Grade; Tumour size (mm); Surgery of primary site; Chemotherapy

@@ -1,0 +1,16 @@
+Feature,Selection frequency,In consensus subset
+Age,1.0,yes
+Grade,1.0,yes
+Histology,1.0,yes
+Tumour size (mm),1.0,yes
+Surgery of primary site,1.0,yes
+Time to treatment (days),1.0,yes
+Sex,0.0,no
+Primary site,0.0,no
+Race/ethnicity,0.0,no
+Radiation,0.0,no
+Surgery/radiation sequence,0.0,no
+Chemotherapy,0.0,no
+Median household income,0.0,no
+Rural-urban continuum,0.0,no
+Diagnostic confirmation,0.0,no

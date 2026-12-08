@@ -1,0 +1,11 @@
+Model,Feature set,Tuning CV ROC-AUC,Selected hyperparameters
+XGBoost,All,0.7999,"subsample=0.7, reg_lambda=10, n_estimators=500, min_child_weight=1, max_depth=6, learning_rate=0.03, colsample_bytree=0.8"
+XGBoost,GA,0.7914,"subsample=0.8, reg_lambda=5, n_estimators=500, min_child_weight=5, max_depth=4, learning_rate=0.03, colsample_bytree=0.6"
+Random Forest,All,0.7968,"n_estimators=300, min_samples_leaf=10, max_features=sqrt, max_depth=None"
+Random Forest,GA,0.7876,"n_estimators=300, min_samples_leaf=1, max_features=log2, max_depth=12"
+Logistic Regression,All,0.7862,C=1
+Logistic Regression,GA,0.7786,C=100
+Linear SVM,All,0.7857,C=0.1
+Linear SVM,GA,0.7776,C=10
+KNN,All,0.7813,"weights=distance, p=1, n_neighbors=101"
+KNN,GA,0.7779,"weights=uniform, p=1, n_neighbors=101"
